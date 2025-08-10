@@ -1,4 +1,4 @@
-# Smallest.ai Interview Call Agent Workflow
+# Interview Call Agent Workflow
 
 This repository contains the workflow configuration JSON for a call agent built using [Smallest.ai](https://smallest.ai) to conduct structured interviews.
 
@@ -46,12 +46,6 @@ The workflow JSON includes:
 ## License
 
 This project is open for personal and educational use. Please credit appropriately if used commercially.
-
----
-
-If you want help building the frontend or backend to integrate with this workflow, check out my other repos or contact me.
-
----
 
 *Created with ❤️ for automated interview solutions*
 
